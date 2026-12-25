@@ -1,0 +1,27 @@
+{
+  "tag_name": "0.6.12",
+  "build": 155,
+  "name": "CinemaHome 0.6.12",
+  "body": "## 🎬 تحديث سينما هوم الجديد للموبايل 0.6.12\n\n✨ **شنو الجديد:**\n\n▶️ **تشغيل تلقائي حسب الدقة**\nاختار الدقات اللي تريدها (4K، 1080p…) والتطبيق يشغّل أفضل رابط وحده، بدون صفحة الروابط.\n\n📍 **وين تلكاه:**\n1. افتح الإعدادات\n2. ادخل على «ميزات سينما هوم»\n3. اضغط «تشغيل الروابط تلقائيًا»\n4. اختار الدقات واضغط «تم»\n\n- مصادر وروابط أكثر بجميع الشبكات، تنضاف وتتحدث وحدها.\n- ترجمات عربية أكثر، وتطلع على كل روابط الفلم أو الحلقة.\n- مزامنة الترجمة مع صوت الفلم صارت أدق (أندرويد).\n- إذا الرابط ما اشتغل، التطبيق يبدّله وحده برابط ثاني.\n- الروابط صارت مرتبة من أعلى دقة لأقل دقة بتبويب «الكل».\n\n📌 **مهم:** إذا نسختك قديمة وما وصلك إشعار التحديث، نزّل النسخة من الرابط مرة وحدة. تتنصب فوق القديمة وتبقى بياناتك.\n",
+  "html_url": "https://github.com/Abn3li1/CinemaHome-Mobile/releases/tag/0.6.12",
+  "assets": [
+    {
+      "name": "CinemaHome-0.6.12-universal.apk",
+      "browser_download_url": "https://github.com/Abn3li1/CinemaHome-Mobile/releases/download/0.6.12/CinemaHome-0.6.12-universal.apk",
+      "size": 165492737,
+      "digest": "sha256:c6bfb4e7a1edb3595bfbe13de4df7c7fa264a43886fbf84b60f6b350c536a64a"
+    },
+    {
+      "name": "CinemaHome-0.6.12-arm64-v8a.apk",
+      "browser_download_url": "https://github.com/Abn3li1/CinemaHome-Mobile/releases/download/0.6.12/CinemaHome-0.6.12-arm64-v8a.apk",
+      "size": 57254033,
+      "digest": "sha256:daa4acdf609da34528d0c634aa71db3e65bb9e59d6d274e38f752d6c0678d51c"
+    },
+    {
+      "name": "CinemaHome-0.6.12-armeabi-v7a.apk",
+      "browser_download_url": "https://github.com/Abn3li1/CinemaHome-Mobile/releases/download/0.6.12/CinemaHome-0.6.12-armeabi-v7a.apk",
+      "size": 54780939,
+      "digest": "sha256:ddca0e5d5afc37a1fa665af821e4c5fcf58a838bbbaf9a2cc7830edc2a28eb45"
+    }
+  ]
+}
