@@ -127,7 +127,8 @@ x.onload=function(){
   if(v)document.getElementById('ver').textContent='الإصدار '+v;
   (r.assets||[]).forEach(function(a){
     var n=a.name.toLowerCase(),mb=' · '+Math.round(a.size/1048576)+' MB';
-    if(/\.apk$/.test(n)){document.getElementById('apk').href=a.browser_download_url;document.getElementById('apksize').textContent=mb}
+    // One file per processor is there for the app's own updater; people get the one for every phone.
+    if(/\.apk$/.test(n)&&!/arm64|armeabi|x86/.test(n)){document.getElementById('apk').href=a.browser_download_url;document.getElementById('apksize').textContent=mb}
     if(/\.ipa$/.test(n)){document.getElementById('ipa').href=a.browser_download_url;document.getElementById('ipasize').textContent=mb}
   });
   var t=(r.body||'').replace(/\r/g,'').replace(/^##.*$/m,'').replace(/^-\s*/gm,'• ').replace(/\*\*/g,'').trim();
